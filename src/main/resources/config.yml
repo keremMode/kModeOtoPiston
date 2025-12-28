@@ -1,0 +1,21 @@
+# kModeOtoPiston Ayar Dosyasi
+
+enabled: true
+disabled-worlds:
+  - "spawn"
+
+harvestable-blocks:
+  wheat: true
+  carrots: true
+  potatoes: true
+  beetroots: true
+  cocoa: true
+  nether_wart: true
+  sweet_berry_bush: true
+  glow_berries: true
+  melon: true
+  pumpkin: true
+  sugar_cane: true
+  bamboo: true
+  cactus: true
+  kelp: true

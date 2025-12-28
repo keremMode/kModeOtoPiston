@@ -1,0 +1,10 @@
+name: kModeOtoPiston
+version: 1.0
+main: dev.keremMode.otomatikPiston.OtomatikPiston
+api-version: 1.16
+authors: [KeremMode]
+description: Otomatik Piston
+
+config:
+  enabled: true
+  disabled-worlds: []
