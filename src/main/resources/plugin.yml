@@ -1,10 +1,9 @@
 name: kModeOtoPiston
-version: 1.0
+version: ${project.version}
 main: dev.keremMode.otomatikPiston.OtomatikPiston
 api-version: 1.16
-authors: [KeremMode]
-description: Otomatik Piston
-
+author: keremMode
+description: "keremMode Otomatik Piston Eklentisi"
 config:
   enabled: true
   disabled-worlds: []
